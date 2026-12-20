@@ -1,0 +1,20 @@
+name: "Своя история или тема"
+description: "Поделиться воспоминанием или предложить тему"
+labels: ["story"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: "О какой вещи или теме"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: "Ваша история или предложение"
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: "Можно ли упомянуть вас в фильме или на сайте (как подписать)"

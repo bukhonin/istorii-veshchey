@@ -1,0 +1,20 @@
+name: "Исправление"
+description: "Нашли ошибку в фильме или на сайте"
+labels: ["correction"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: "Какой фильм или страница (ссылка)"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: "Что не так и как правильно"
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: "Источник, подтверждающий исправление (ссылка, книга, документ)"

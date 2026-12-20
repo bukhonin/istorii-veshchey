@@ -1,0 +1,20 @@
+name: "Вопрос"
+description: "Задать вопрос автору"
+labels: ["question"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: "К какому фильму или странице"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: "Ваш вопрос"
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: "Что вы уже нашли сами (необязательно)"
