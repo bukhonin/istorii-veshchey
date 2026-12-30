@@ -97,3 +97,5 @@ footer.bot li{margin:.5em 0}
 @media(max-width:760px){html{font-size:19px}.hero{grid-template-columns:1fr}h1{font-size:1.7rem}.page{padding:16px 14px}.grid,.grid.two{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:no-preference){.card{transition:transform .15s}.card:hover{transform:translate(-2px,-2px)}}
 @media print{header.top nav,.skip,footer.bot{display:none}body{background:#fff}}
+
+main,footer{overflow-wrap:anywhere}
